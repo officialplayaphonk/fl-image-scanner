@@ -1,0 +1,15 @@
+# Build output and editor state
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local FL Studio projects, presets and archives
+*.[fF][lL][pP]
+*.[fF][sS][tT]
+*.[zZ][iI][pP]
+*.log
